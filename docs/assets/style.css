@@ -26,3 +26,5 @@ footer{display:flex;justify-content:center;background:#090909;border-top:1px sol
 .github{padding:10px 20px;background:#202020;border:1px solid #666;font-size:14px}
 .github svg{fill:currentColor}
 @media(max-width:600px){.header{padding:16px 5%;row-gap:18px}.nav{grid-row:2;grid-column:1/-1;justify-content:center}.header-right{grid-column:3}.nav a{width:min(40vw,156px);height:43px;font-size:14px}.logo{width:56px}}
+
+.header{background:#000;padding:0 4%;height:80px}.brand strong{font:750 32px/1 system-ui,sans-serif}.brand span{font-size:10px}.nav{gap:12px}.nav a{width:auto;min-width:104px;padding:0 22px;background:#141414;border:1px solid #424242;border-radius:7px}.nav a[aria-current=page],.nav a:hover{background:#252525;border-color:#888;color:white}@media(max-width:600px){.header{height:auto;padding:16px 5%}.nav a{padding:0 12px}}
