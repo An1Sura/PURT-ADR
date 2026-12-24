@@ -18,7 +18,9 @@ a:focus-visible{outline:3px solid white;outline-offset:4px}
 .nav a:hover,.github:hover{background:#303030;border-color:#aaa}
 .nav a:active,.github:active{background:#383838}
 main{flex:1;width:90%;margin:auto}
-h1{font-size:2rem;margin-top:48px}
+.shell:has(>p:only-child){display:grid;place-items:center}
+.shell>p:only-child{margin:0;color:#aaa;font:600 16px/1.5 system-ui,sans-serif;letter-spacing:.16em;text-indent:.16em}
+.nav a[aria-current=page]{background:#211e17;border-color:#8c7954;color:#f1d69e}
 footer{display:flex;justify-content:center;background:#090909;border-top:1px solid #2a2a2a;padding:17px}
 .github{padding:10px 20px;background:#202020;border:1px solid #666;font-size:14px}
 .github svg{fill:currentColor}
